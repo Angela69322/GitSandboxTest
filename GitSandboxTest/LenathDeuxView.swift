@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct LenathDeux: View {
+struct LenathDeuxView: View {
     var body: some View {
         Text("  2 em ESSAI pour LENATH */ SUPER !!!!!")
             .font(.largeTitle)
@@ -16,5 +16,5 @@ struct LenathDeux: View {
 }
 
 #Preview {
-    LenathDeux()
+    LenathDeuxView()
 }
