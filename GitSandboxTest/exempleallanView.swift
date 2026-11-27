@@ -17,6 +17,7 @@ struct exempleallanView: View {
         Text("Allan allan allan allan!")
         Text("Allan allan allan allan!")
         Text("Allan allan allan allan!")
+        Text("Allan tu exagères un peu  !!")
 
 
 
