@@ -9,7 +9,7 @@ import SwiftUI
 
 struct LenathDeuxView: View {
     var body: some View {
-        Text("  2 em ESSAI pour LENATH */ SUPER !!!!!")
+        Text("  2 em LENATH */ SUPER !!!!!")
             .font(.largeTitle)
                 .bold()
     }
